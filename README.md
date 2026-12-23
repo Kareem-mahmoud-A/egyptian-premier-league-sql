@@ -3,6 +3,10 @@
 A small SQL project: take one season of Egyptian Premier League results, load it into
 SQLite, and answer ten questions about it with queries instead of pandas.
 
+![The 2024-25 league table rebuilt from 153 results by one SQL query](league_table.png)
+
+*The table query 4 returns, rendered: eighteen teams, 153 matches, points and goal difference.*
+
 It is here to show the SQL side of the toolkit - `CASE`, `UNION ALL`, common table
 expressions, aggregates and subqueries - on data where the answers can be checked by hand.
 
